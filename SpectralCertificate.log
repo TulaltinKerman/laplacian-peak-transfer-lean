@@ -1,0 +1,6 @@
+'PeakDotReview.spectralBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.alignedPeak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.coincidentNoCancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.addAligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.twoSignalFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.twoSignalDeficit' depends on axioms: [propext, Classical.choice, Quot.sound]

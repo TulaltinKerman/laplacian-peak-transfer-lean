@@ -1,0 +1,8 @@
+'PeakDotReview.pairNormEquality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphPeakTermNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphCoeffZeroPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphPeakTermZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphPeakSineZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphJointNonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphPeakLattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphExactPeakTimedBound' depends on axioms: [propext, Classical.choice, Quot.sound]

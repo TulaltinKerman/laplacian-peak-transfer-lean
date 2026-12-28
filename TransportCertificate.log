@@ -1,0 +1,5 @@
+'PeakDotReview.summationByParts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.sourceSinkPairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.weightedPotentialCauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.boundedCurrentEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.transportCubic' depends on axioms: [propext, Classical.choice, Quot.sound]

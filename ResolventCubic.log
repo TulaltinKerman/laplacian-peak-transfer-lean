@@ -1,0 +1,5 @@
+'PeakDotReview.shiftedLaplacianPosDef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.scaledResolventEquation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.scaledResolventEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.scaledGraphResolventCubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphResolventCubic' depends on axioms: [propext, Classical.choice, Quot.sound]

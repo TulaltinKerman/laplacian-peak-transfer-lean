@@ -1,0 +1,5 @@
+'PeakDotReview.cosh_nine_four_lt_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.cosh_log_ratio_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.log_ratio_stretch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.chebyshevWindowFactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.polynomialWindow' depends on axioms: [propext, Classical.choice, Quot.sound]

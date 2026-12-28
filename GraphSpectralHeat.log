@@ -1,0 +1,8 @@
+'PeakDotReview.graphSpectralMatrixPow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphSpectralMatrixScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphSpectralMatrixSub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphHeatShiftNonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.matrixPowEntryNonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.realExpSeriesSummable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphSpectralExpNonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphSpectralHeatNonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]

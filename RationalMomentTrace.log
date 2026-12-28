@@ -1,0 +1,6 @@
+'PeakDotReview.weightedVandermondeEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.rationalMomentTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphIntegerMoments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphJointTraceRational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphExactPeakIntegralSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphExactPeakSizeExplicit' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'PeakDotReview.truncatedSeriesDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.truncatedSeriesEval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.truncatedSeriesAtZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.truncatedSeriesTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.positivePolynomialWindow' depends on axioms: [propext, Classical.choice, Quot.sound]

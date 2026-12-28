@@ -1,0 +1,4 @@
+'PeakDotReview.reciprocalSquareCubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.rampSumOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.rampEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.rampEnergyBound' depends on axioms: [propext, Classical.choice, Quot.sound]

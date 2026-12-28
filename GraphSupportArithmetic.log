@@ -1,0 +1,8 @@
+GraphSupportArithmetic.lean:41:24: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+'PeakDotReview.graphLaplacianIntMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphEigenvalueIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphJointIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphSupportCoeffSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphSupportSumPositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphTraceRationalImpliesIntegralSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphExactPeakIntegralIfTraceRational' depends on axioms: [propext, Classical.choice, Quot.sound]

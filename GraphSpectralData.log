@@ -1,0 +1,12 @@
+GraphSpectralData.lean:78:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+GraphSpectralData.lean:82:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+'PeakDotReview.graphEigenNonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphEigenEquation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphQOrthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphQOrthogonal'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphRowDot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphRowMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphSpectralMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphZeroEigenConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphNonzeroEigenSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphZeroEigenProjection' depends on axioms: [propext, Classical.choice, Quot.sound]

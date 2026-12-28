@@ -1,0 +1,4 @@
+'PeakDotReview.pairDivergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphHalfCurrent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphVoltageDivergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphResolventRampBound' depends on axioms: [propext, Classical.choice, Quot.sound]

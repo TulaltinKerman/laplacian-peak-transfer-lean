@@ -1,0 +1,31 @@
+GraphEvolution.lean:78:99: warning: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.re_sum, Complex.mul_re, Complex.ofReal_re, Complex.ofReal_im, zero_mul, sub_zero, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GraphEvolution.lean:78:108: warning: This simp argument is unused:
+  add_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.re_sum, Complex.mul_re, Complex.ofReal_re, Complex.ofReal_im, zero_mul, sub_zero, mul_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+GraphEvolution.lean:80:99: warning: This simp argument is unused:
+  mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Complex.im_sum, Complex.mul_im, Complex.ofReal_re, Complex.ofReal_im, zero_mul, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'PeakDotReview.graphComplexQProd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphComplexQProd'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphLaplacianComplexMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphComplexLaplacianSpectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphComplexShiftSpectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphComplexEvolutionSpectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphComplexEvolutionEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphComplexGrouping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphEvolutionPeakEquivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.exactLaplacianPeakVertexBound' depends on axioms: [propext, Classical.choice, Quot.sound]

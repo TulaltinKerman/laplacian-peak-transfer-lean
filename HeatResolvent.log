@@ -1,0 +1,8 @@
+HeatResolvent.lean:48:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'PeakDotReview.weightedHeatEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.weightedHeatIntegrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.heatResolventIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.weightedWindowLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.scalarResolventLower' depends on axioms: [propext, Classical.choice, Quot.sound]

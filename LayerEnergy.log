@@ -1,0 +1,11 @@
+LayerEnergy.lean:103:0: warning: automatically included section variable(s) unused in theorem `PeakDotReview.graphRampEnergyBound`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'PeakDotReview.adjacentMassSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.forwardCutNonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.pairRampEdgeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.forwardCutSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.graphRampEnergyBound' depends on axioms: [propext, Classical.choice, Quot.sound]

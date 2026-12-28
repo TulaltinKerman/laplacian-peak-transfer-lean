@@ -1,0 +1,11 @@
+HeatWindow.lean:28:18: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+HeatWindow.lean:46:74: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+HeatWindow.lean:48:29: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'PeakDotReview.avgFactorUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.integralExpMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.avgTermIntegral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.spectralHeatAverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.heatTailSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeakDotReview.positiveHeatWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
