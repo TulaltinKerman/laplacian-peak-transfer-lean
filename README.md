@@ -24,6 +24,10 @@ The stronger lattice statement `graphLatticeSizeBound` has γ d³ / [28 exp(2) (
 - RationalMomentTrace: **independent rational-trace proof** from rational moments. For the Vandermonde matrix W of distinct active eigenvalues and corresponding nonzero weights c, H₀=Wᵀdiag(c)W and H₁=Wᵀdiag(cλ)W. Since H₀ is invertible, tr(H₀⁻¹H₁)=∑λ. Integer moments are the entries of powers of the actual integer Laplacian. Both H matrices are rational; hence the distinct active eigenvalues have rational sum. This discharges the remaining arithmetic premise and proves exact peak joint support is contained in ℕ.
 - GraphEvolution: actual complex matrix exponential equals the grouped mixed spectral sum. Final theorem exactLaplacianPeakVertexBound uses that matrix exponential directly.
 
+## Prior work
+
+The peak-transfer definition, the size question (Open Problem 7.2), and the necessary mutual-spectrum integrality condition (Corollary 5.5) are due to [Coutinho, Guo and Schmeits](https://arxiv.org/abs/2505.11986v4). We independently formalize the known integrality condition and improve the general Laplacian bound of [Osborne and Houck](https://arxiv.org/abs/2611.21567v1), Theorem 4.3. See [related work](RELATED-WORK.md) for the scope of the literature check.
+
 ## Scope
 
 The improved universal vertex bound is complete in Lean, not conditional on a spectral or graph certificate. No sorryAx or extra axioms; all printed axioms are standard only. Lean v4.34.1 (5045d0056413266e57c625dcd7c365b10e377c52); Mathlib v4.34.1 (d13f23b723b8a846827a245b89c10fc7d3f11612). Prior construction-related finite arithmetic certificates are included; the high-amplitude graph family itself, stronger general edge estimate and log-free cubic/quintic conjectures are separate and are NOT formalized by this checkpoint. Neither peer review nor absolute priority is claimed.
@@ -32,7 +36,7 @@ Reproduce with exact Mathlib checkout, Lean version, cached imports: bash check.
 
 GraphEdgeCorollary: since connected graphs satisfy |E|+1≥|V|, the same explicit lower bound holds for |E|+1. This strictly strengthens the original quadratic edge lower bound of Osborne–Houck in the asymptotic regime. It remains distinct from the unverified nearly quintic estimate in the larger manuscript.
 
-Clean replay: 25 modules, 161 named theorem audits (24-module sequential clean replay plus the edge corollary compiled against those clean dependencies). The four-page [preprint PDF](vertex-bound.pdf) and [LaTeX source](vertex-bound.tex) are included. The logged local filesystem prefixes have been normalized to relative paths for publication.
+Clean replay: 25 modules, 161 named theorem audits (24-module sequential clean replay plus the edge corollary compiled against those clean dependencies). The [preprint PDF](vertex-bound.pdf) and [LaTeX source](vertex-bound.tex) are included. The logged local filesystem prefixes have been normalized to relative paths for publication.
 
 ## Attribution
 
