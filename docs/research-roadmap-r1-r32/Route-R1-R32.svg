@@ -1,0 +1,273 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="594mm" height="420.75mm" viewBox="0 0 2640 1870" lang="zh-CN"><title>拉普拉斯峰值态传输 · 三次顶点下界证明路线图</title><desc>截至 R32。实线标出已证依赖，虚线为待证步骤。下方三栏列出附加条件和失效范围。</desc>
+<rect x="0" y="0" width="2640" height="1870" rx="0" fill="#F4F7FA" stroke="none" stroke-width="2"/>
+<g id="header">
+<rect x="0" y="0" width="2640" height="164" rx="0" fill="#102940" stroke="none" stroke-width="2"/>
+<rect x="72" y="31" width="7" height="102" rx="0" fill="#60D2BB" stroke="none" stroke-width="2"/>
+<text x="104" y="56" fill="#A0E6D6" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="22.00" font-weight="700" text-anchor="start">量子信息    /    组合拉普拉斯矩阵                                   研究路线     R1 – R32</text>
+<text x="102" y="119" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="53.00" font-weight="700" text-anchor="start">精确峰值传输的距离代价</text>
+<text x="766" y="118" fill="#D0E4F5" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="38.00" font-weight="400" text-anchor="start">三次顶点下界证明路线图</text>
+<text x="1626" y="53" fill="#FDE4AC" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="28.00" font-weight="700" text-anchor="start">截至 R32     ·     一般图仍未解决</text>
+<polyline points="1628,93 1680,93" fill="none" stroke="#9BC9FF" stroke-linejoin="round" stroke-width="4" />
+<path d="M0 0 L-15 -7 L-15 7 Z" transform="translate(1680 93) rotate(0.0)" fill="#9BC9FF"/>
+<text x="1695" y="100" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="21.00" font-weight="700" text-anchor="start">已证推导</text>
+<polyline points="1838,93 1890,93" fill="none" stroke="#FFCB74" stroke-linejoin="round" stroke-width="4" stroke-dasharray="11 9"/>
+<path d="M0 0 L-15 -7 L-15 7 Z" transform="translate(1890 93) rotate(0.0)" fill="#FFCB74"/>
+<text x="1907" y="100" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="21.00" font-weight="700" text-anchor="start">待证步骤</text>
+<rect x="2051" y="79" width="24" height="24" rx="5" fill="#62D9BA" stroke="none" stroke-width="2"/>
+<text x="2087" y="100" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="21.00" font-weight="700" text-anchor="start">附条件成立</text>
+<text x="2276" y="100" fill="#FFA4AA" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="32.00" font-weight="700" text-anchor="start">×</text>
+<text x="2310" y="100" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="21.00" font-weight="700" text-anchor="start">反例仅限所述命题</text>
+<text x="1627" y="139" fill="#C7D8E6" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="19.50" font-weight="400" text-anchor="start">＋ 表示合用两个输入。下方三栏按论证分组，编号对应逐轮索引。</text>
+</g>
+<g id="node-P">
+<rect x="72" y="195" width="579" height="178" rx="17" fill="#FFFFFF" stroke="#D2DEE7" stroke-width="2"/>
+<rect x="94" y="213" width="48" height="32" rx="6" fill="#165692" stroke="none" stroke-width="2"/>
+<text x="118" y="237" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="21.00" font-weight="700" text-anchor="middle">P</text>
+<text x="155" y="237" fill="#165692" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="20.00" font-weight="700" text-anchor="start">定义  ·  有限简单连通无权图</text>
+<text x="95" y="281" fill="#102940" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="31.00" font-weight="700" text-anchor="start">两点相距 d，图有 n 个顶点</text>
+<text x="95" y="319" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="24.00" font-weight="400" text-anchor="start">L = D − A，存在 t &gt; 0 使</text>
+<text x="95" y="351" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="24.00" font-weight="400" text-anchor="start">|(exp(−itL))ᵤᵥ| = Σ<tspan y="359.88" font-size="17.28">λ</tspan><tspan y="351"> |c</tspan><tspan y="359.88" font-size="17.28">λ</tspan><tspan y="351">|，峰值可小于 1。</tspan></text>
+</g>
+<g id="node-I">
+<rect x="711" y="195" width="579" height="178" rx="17" fill="#FFFFFF" stroke="#D2DEE7" stroke-width="2"/>
+<rect x="733" y="213" width="48" height="32" rx="6" fill="#165692" stroke="none" stroke-width="2"/>
+<text x="757" y="237" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="21.00" font-weight="700" text-anchor="middle">I</text>
+<text x="794" y="237" fill="#165692" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="20.00" font-weight="700" text-anchor="start">联合谱  ·  CGS 推论 5.5  /  R1</text>
+<text x="734" y="281" fill="#102940" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="31.00" font-weight="700" text-anchor="start">只有 c<tspan y="292.47" font-size="22.32">λ</tspan><tspan y="281"> ≠ 0 的频率必须为整数</tspan></text>
+<text x="734" y="319" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="24.00" font-weight="400" text-anchor="start">c<tspan y="327.88" font-size="17.28">λ</tspan><tspan y="319"> 是整块谱投影在两标记间的条目。</tspan></text>
+<text x="734" y="351" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="24.00" font-weight="400" text-anchor="start">零模 1/n 固定相位。单点谱可含无理数。</text>
+</g>
+<g id="node-Q">
+<rect x="1350" y="195" width="579" height="178" rx="17" fill="#FFFFFF" stroke="#D2DEE7" stroke-width="2"/>
+<rect x="1372" y="213" width="48" height="32" rx="6" fill="#165692" stroke="none" stroke-width="2"/>
+<text x="1396" y="237" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="21.00" font-weight="700" text-anchor="middle">Q</text>
+<text x="1433" y="237" fill="#165692" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="20.00" font-weight="700" text-anchor="start">独立输入  ·  真实图上的正电流</text>
+<text x="1373" y="281" fill="#102940" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="31.00" font-weight="700" text-anchor="start">正预解式的远点上界</text>
+<text x="1373" y="319" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="24.00" font-weight="400" text-anchor="start">任意 s &gt; 0，有 [(I + sL)⁻¹]ᵤᵥ ≤ 4s/d³。</text>
+<text x="1373" y="351" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="24.00" font-weight="400" text-anchor="start">边电流与分层能量给出，毋须峰值。</text>
+</g>
+<g id="node-B">
+<rect x="1989" y="195" width="579" height="178" rx="17" fill="#E5F1FF" stroke="#D2DEE7" stroke-width="2"/>
+<rect x="2011" y="213" width="48" height="32" rx="6" fill="#165692" stroke="none" stroke-width="2"/>
+<text x="2035" y="237" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="21.00" font-weight="700" text-anchor="middle">B</text>
+<text x="2072" y="237" fill="#165692" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="20.00" font-weight="700" text-anchor="start">公开基线  ·  R1 定理 2.3  /  本仓库 Lean</text>
+<text x="2012" y="281" fill="#102940" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="31.00" font-weight="700" text-anchor="start">n = Ω(d³ / log log d)</text>
+<text x="2012" y="319" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="24.00" font-weight="400" text-anchor="start">合用 I、Q 与正热窗的多项式估计。</text>
+<text x="2012" y="351" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="24.00" font-weight="400" text-anchor="start">一般图仍有双对数损失。</text>
+</g>
+<polyline points="656,285 705,285" fill="none" stroke="#165692" stroke-linejoin="round" stroke-width="4" />
+<path d="M0 0 L-15 -7 L-15 7 Z" transform="translate(705 285) rotate(0.0)" fill="#165692"/>
+<polyline points="1934,285 1983,285" fill="none" stroke="#165692" stroke-linejoin="round" stroke-width="4" />
+<path d="M0 0 L-15 -7 L-15 7 Z" transform="translate(1983 285) rotate(0.0)" fill="#165692"/>
+<circle cx="1320" cy="285" r="20" fill="#165692"/>
+<text x="1320" y="294" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="29.00" font-weight="700" text-anchor="middle">+</text>
+<g id="edge-IQ-N">
+<polyline points="1320,306 1320,411 362,411 362,444" fill="none" stroke="#165692" stroke-linejoin="round" stroke-width="3.6" />
+<path d="M0 0 L-15 -7 L-15 7 Z" transform="translate(362 444) rotate(90.0)" fill="#165692"/>
+<rect x="515" y="388" width="696" height="41" rx="5" fill="#F4F7FA" stroke="none" stroke-width="2"/>
+<text x="863" y="418" fill="#165692" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="22.00" font-weight="700" text-anchor="middle">另一用法　将常数投影到保留的指数函数空间</text>
+<text x="1371" y="420" fill="#102940" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.00" font-weight="700" text-anchor="start">下排主线取 S = d³/n，T = S/128 ≥ 128，M = 8192 log n / T。</text>
+</g>
+<g id="node-N">
+<rect x="72" y="450" width="579" height="216" rx="17" fill="#FFFFFF" stroke="#D2DEE7" stroke-width="2"/>
+<rect x="94" y="468" width="48" height="32" rx="6" fill="#165692" stroke="none" stroke-width="2"/>
+<text x="118" y="492" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="21.00" font-weight="700" text-anchor="middle">N</text>
+<text x="155" y="492" fill="#165692" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="20.00" font-weight="700" text-anchor="start">必要条件  ·  R31 N  /  R32 §2</text>
+<text x="95" y="536" fill="#102940" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="31.00" font-weight="700" text-anchor="start">足够多的整数频率有大权重</text>
+<text x="95" y="574" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="24.00" font-weight="400" text-anchor="start">J 由满足 n|cⱼ| ≥ exp(Tj/2) 的正整数 j 组成。</text>
+<text x="95" y="608" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="24.00" font-weight="400" text-anchor="start">J 中各项 1/j 的和至少为 T log(2) / 2。</text>
+<text x="95" y="642" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="24.00" font-weight="400" text-anchor="start">只用联合谱整数性，不要求完美传输。</text>
+</g>
+<g id="node-E">
+<rect x="711" y="450" width="579" height="216" rx="17" fill="#FFFFFF" stroke="#D2DEE7" stroke-width="2"/>
+<rect x="733" y="468" width="48" height="32" rx="6" fill="#165692" stroke="none" stroke-width="2"/>
+<text x="757" y="492" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="21.00" font-weight="700" text-anchor="middle">E</text>
+<text x="794" y="492" fill="#165692" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="20.00" font-weight="700" text-anchor="start">N ＋ Q ＋ 首次离开分解  ·  R32 定理 1</text>
+<text x="734" y="536" fill="#102940" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="31.00" font-weight="700" text-anchor="start">一个固定端点的每个合格区域</text>
+<text x="734" y="574" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="24.00" font-weight="400" text-anchor="start">对右侧每个 K，式 (2) 的和都 ≥ T/1024。</text>
+<text x="734" y="608" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="24.00" font-weight="400" text-anchor="start">只数出口向量的不同极点 −μ，0 &lt; μ ≤ M。</text>
+<text x="734" y="642" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="24.00" font-weight="400" text-anchor="start">其数量至少为 T ⌊2<tspan y="633.12" font-size="17.28">T/8</tspan><tspan y="642">⌋ / 2048。</tspan></text>
+</g>
+<g id="node-O">
+<rect x="1350" y="450" width="579" height="216" rx="17" fill="#FFF5DF" stroke="#995100" stroke-width="2" stroke-dasharray="12 8"/>
+<rect x="1372" y="468" width="48" height="32" rx="6" fill="#995100" stroke="none" stroke-width="2"/>
+<text x="1396" y="492" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="21.00" font-weight="700" text-anchor="middle">O</text>
+<text x="1433" y="492" fill="#995100" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="20.00" font-weight="700" text-anchor="start">待证的充分条件  ·  R32 式 (2)</text>
+<text x="1373" y="536" fill="#102940" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="31.00" font-weight="700" text-anchor="start">能否在两端各找到一个低成本区域？</text>
+<text x="1373" y="574" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="24.00" font-weight="400" text-anchor="start">目标为 Σ (1+μ) / max(K,μ)² &lt; T/1024。</text>
+<text x="1373" y="608" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="24.00" font-weight="400" text-anchor="start">1 ≤ K ≤ 2<tspan y="599.12" font-size="17.28">T/8</tspan><tspan y="608"> 取整数，两端可分别选择。</tspan></text>
+<text x="1373" y="642" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="24.00" font-weight="400" text-anchor="start">若对所有充分大的 S 都成立，就与 E 矛盾。</text>
+</g>
+<g id="node-G">
+<rect x="1989" y="450" width="579" height="216" rx="17" fill="#FFF5DF" stroke="#995100" stroke-width="2" stroke-dasharray="12 8"/>
+<rect x="2011" y="468" width="48" height="32" rx="6" fill="#995100" stroke="none" stroke-width="2"/>
+<text x="2035" y="492" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="21.00" font-weight="700" text-anchor="middle">G</text>
+<text x="2072" y="492" fill="#995100" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="20.00" font-weight="700" text-anchor="start">一般图目标  ·  未解决</text>
+<text x="2012" y="536" fill="#102940" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="31.00" font-weight="700" text-anchor="start">存在绝对常数 c &gt; 0</text>
+<text x="2012" y="574" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="24.00" font-weight="400" text-anchor="start">对每个精确峰值点对，n ≥ c d³。</text>
+<text x="2012" y="608" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="24.00" font-weight="400" text-anchor="start">等价于所有这类点对的 S 一致有界。</text>
+<text x="2012" y="642" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="24.00" font-weight="400" text-anchor="start">尚无完整证明，亦无次三次无权反例。</text>
+</g>
+<polyline points="656,558 705,558" fill="none" stroke="#165692" stroke-linejoin="round" stroke-width="4" />
+<path d="M0 0 L-15 -7 L-15 7 Z" transform="translate(705 558) rotate(0.0)" fill="#165692"/>
+<polyline points="1295,558 1344,558" fill="none" stroke="#995100" stroke-linejoin="round" stroke-width="4" stroke-dasharray="11 9"/>
+<path d="M0 0 L-15 -7 L-15 7 Z" transform="translate(1344 558) rotate(0.0)" fill="#995100"/>
+<polyline points="1934,558 1983,558" fill="none" stroke="#995100" stroke-linejoin="round" stroke-width="4" stroke-dasharray="11 9"/>
+<path d="M0 0 L-15 -7 L-15 7 Z" transform="translate(1983 558) rotate(0.0)" fill="#995100"/>
+<polyline points="362,670 362,717" fill="none" stroke="#006953" stroke-linejoin="round" stroke-width="3.6" />
+<path d="M0 0 L-15 -7 L-15 7 Z" transform="translate(362 717) rotate(90.0)" fill="#006953"/>
+<polyline points="1001,670 1001,717" fill="none" stroke="#006953" stroke-linejoin="round" stroke-width="3.6" />
+<path d="M0 0 L-15 -7 L-15 7 Z" transform="translate(1001 717) rotate(90.0)" fill="#006953"/>
+<g id="node-M">
+<rect x="72" y="723" width="579" height="168" rx="17" fill="#E7F6F0" stroke="#D2DEE7" stroke-width="2"/>
+<rect x="94" y="741" width="48" height="32" rx="6" fill="#006953" stroke="none" stroke-width="2"/>
+<text x="118" y="765" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="21.00" font-weight="700" text-anchor="middle">M</text>
+<text x="155" y="765" fill="#006953" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="20.00" font-weight="700" text-anchor="start">附加条件  ·  R31 N §§5–7</text>
+<text x="95" y="809" fill="#102940" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="28.00" font-weight="700" text-anchor="start">用稠密分层子图覆盖高度数顶点</text>
+<text x="95" y="847" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.00" font-weight="400" text-anchor="start">若各覆盖子图满足规定的体积、层宽和能量条件，</text>
+<text x="95" y="879" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.00" font-weight="400" text-anchor="start">则 S 有界。例外度数窗口的总贡献仍待控制。</text>
+</g>
+<g id="node-A">
+<rect x="711" y="723" width="579" height="168" rx="17" fill="#E7F6F0" stroke="#D2DEE7" stroke-width="2"/>
+<rect x="733" y="741" width="48" height="32" rx="6" fill="#006953" stroke="none" stroke-width="2"/>
+<text x="757" y="765" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="21.00" font-weight="700" text-anchor="middle">A</text>
+<text x="794" y="765" fill="#006953" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="20.00" font-weight="700" text-anchor="start">附加条件  ·  R32 定理 2</text>
+<text x="734" y="809" fill="#102940" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="28.00" font-weight="700" text-anchor="start">两端分别满足分块谱隙条件</text>
+<text x="734" y="847" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.00" font-weight="400" text-anchor="start">分至多 A(1+S)<tspan y="838.49" font-size="16.56">q</tspan><tspan y="847"> t</tspan><tspan y="838.49" font-size="16.56">1−δ</tspan><tspan y="847"> 块，各块内谱隙 &gt; t，</tspan></text>
+<text x="734" y="879" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.00" font-weight="400" text-anchor="start">即可推出 S 有界。中段不需分层。</text>
+</g>
+<g id="node-X">
+<rect x="1350" y="723" width="579" height="168" rx="17" fill="#FFFFFF" stroke="#D2DEE7" stroke-width="2"/>
+<rect x="1372" y="741" width="48" height="32" rx="6" fill="#624A92" stroke="none" stroke-width="2"/>
+<text x="1396" y="765" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="21.00" font-weight="700" text-anchor="middle">X</text>
+<text x="1433" y="765" fill="#624A92" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="20.00" font-weight="700" text-anchor="start">范围  ·  E、O、A 共用同一选区规则</text>
+<text x="1373" y="809" fill="#102940" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="28.00" font-weight="700" text-anchor="start">以标记 x 为中心的闭距离球</text>
+<text x="1373" y="847" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.00" font-weight="400" text-anchor="start">B(x,⌈d/4⌉−1) ⊆ C ⊆ B(x,⌊(d−2)/2⌋)。</text>
+<text x="1373" y="879" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.00" font-weight="400" text-anchor="start">以全度数接地。A 中 1 ≤ t ≤ M，0 &lt; δ ≤ 1。</text>
+</g>
+<g id="node-U">
+<rect x="1989" y="723" width="579" height="168" rx="17" fill="#FFFFFF" stroke="#D2DEE7" stroke-width="2"/>
+<rect x="2011" y="741" width="48" height="32" rx="6" fill="#624A92" stroke="none" stroke-width="2"/>
+<text x="2035" y="765" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="21.00" font-weight="700" text-anchor="middle">U</text>
+<text x="2072" y="765" fill="#624A92" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="20.00" font-weight="700" text-anchor="start">上界实例  ·  OH 定理 4.11  /  R1 定理 6.1</text>
+<text x="2012" y="809" fill="#102940" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="28.00" font-weight="700" text-anchor="start">已有 n = Θ(d³) 的精确峰值族</text>
+<text x="2012" y="847" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.00" font-weight="400" text-anchor="start">OH 给出多项式构造。R1 另给振幅趋近 1 的族。</text>
+<text x="2012" y="879" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.00" font-weight="400" text-anchor="start">实例达到目标量级，普遍下界仍需证明。</text>
+</g>
+<text x="72" y="951" fill="#102940" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="35.00" font-weight="700" text-anchor="start">其他已证结果与失效边界</text>
+<text x="2568" y="948" fill="#456075" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.00" font-weight="400" text-anchor="end">下文 r 是分层的步数。用 r³ 的界控制 d³ 时，必须另有 r ≥ εd，或直接控制实际距离。</text>
+<rect x="72" y="983" width="808" height="785" rx="15" fill="#FFFFFF" stroke="#D8E1E9" stroke-width="2"/>
+<rect x="72" y="983" width="808" height="68" rx="14" fill="#006953" stroke="none" stroke-width="2"/>
+<rect x="72" y="1021" width="808" height="30" rx="0" fill="#006953" stroke="none" stroke-width="2"/>
+<text x="97" y="1028" fill="#E2F0F5" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="25.00" font-weight="700" text-anchor="start">01</text>
+<text x="166" y="1029" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="30.00" font-weight="700" text-anchor="start">哪些额外信息能给出三次下界</text>
+<rect x="916" y="983" width="808" height="785" rx="15" fill="#FFFFFF" stroke="#D8E1E9" stroke-width="2"/>
+<rect x="916" y="983" width="808" height="68" rx="14" fill="#A2333F" stroke="none" stroke-width="2"/>
+<rect x="916" y="1021" width="808" height="30" rx="0" fill="#A2333F" stroke="none" stroke-width="2"/>
+<text x="941" y="1028" fill="#E2F0F5" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="25.00" font-weight="700" text-anchor="start">02</text>
+<text x="1010" y="1029" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="30.00" font-weight="700" text-anchor="start">哪些分层推广已被精确峰值图否定</text>
+<rect x="1760" y="983" width="808" height="785" rx="15" fill="#FFFFFF" stroke="#D8E1E9" stroke-width="2"/>
+<rect x="1760" y="983" width="808" height="68" rx="14" fill="#624A92" stroke="none" stroke-width="2"/>
+<rect x="1760" y="1021" width="808" height="30" rx="0" fill="#624A92" stroke="none" stroke-width="2"/>
+<text x="1785" y="1028" fill="#E2F0F5" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="25.00" font-weight="700" text-anchor="start">03</text>
+<text x="1854" y="1029" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="30.00" font-weight="700" text-anchor="start">局部信息、模型与树的适用范围</text>
+<g id="node-L">
+<rect x="97" y="1074" width="43" height="36" rx="5" fill="#006953" stroke="none" stroke-width="2"/>
+<text x="118.5" y="1101" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.00" font-weight="700" text-anchor="middle">L</text>
+<text x="155" y="1101" fill="#102940" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="27.50" font-weight="700" text-anchor="start">足够稠密的层，或足够多的点对</text>
+<text x="854" y="1099" fill="#006953" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="20.50" font-weight="700" text-anchor="end">R2 · R6</text>
+<text x="99" y="1145" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="400" text-anchor="start">双向满足 R2 定理 10.1 的邻居分布条件，则 r³ ≤ 64000 n。</text>
+<text x="99" y="1182" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="400" text-anchor="start">另一充分条件是正比例的有序点对相距至少 d 且精确达峰。</text>
+<text x="99" y="1219" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="400" text-anchor="start">R6 允许各点对的峰值时刻不同，常数依赖该比例。</text>
+<text x="99" y="1256" fill="#995100" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="700" text-anchor="start">仅有一个标记点对时，密度可能随距离趋零。</text>
+</g>
+<g id="node-C">
+<polyline points="99,1289 853,1289" fill="none" stroke="#D5E0E8" stroke-linejoin="round" stroke-width="2" />
+<rect x="97" y="1312" width="43" height="36" rx="5" fill="#006953" stroke="none" stroke-width="2"/>
+<text x="118.5" y="1339" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.00" font-weight="700" text-anchor="middle">C</text>
+<text x="155" y="1339" fill="#102940" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="27.50" font-weight="700" text-anchor="start">有对称性的覆盖图</text>
+<text x="854" y="1337" fill="#006953" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="20.50" font-weight="700" text-anchor="end">R11 · R24 A</text>
+<text x="99" y="1383" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="400" text-anchor="start">R11 在混合位置数受限时控制绕行。R24 改用径向迹估计。</text>
+<text x="99" y="1420" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="400" text-anchor="start">胞常数空间约化、补空间对标记无贡献等假设仍须保留。</text>
+<text x="99" y="1457" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="400" text-anchor="start">在 R24 的分胞条件下，群平移对称给出实际距离 d³ ≤ Cn。</text>
+<text x="99" y="1494" fill="#995100" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="700" text-anchor="start">只有层数界时，还须核对标记之间的真实距离。</text>
+</g>
+<g id="node-Y">
+<polyline points="99,1527 853,1527" fill="none" stroke="#D5E0E8" stroke-linejoin="round" stroke-width="2" />
+<rect x="97" y="1550" width="43" height="36" rx="5" fill="#006953" stroke="none" stroke-width="2"/>
+<text x="118.5" y="1577" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.00" font-weight="700" text-anchor="middle">Y</text>
+<text x="155" y="1577" fill="#102940" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="27.50" font-weight="700" text-anchor="start">远区输运与完整距离带</text>
+<text x="854" y="1575" fill="#006953" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="20.50" font-weight="700" text-anchor="end">R12–R14</text>
+<text x="99" y="1621" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="400" text-anchor="start">R12 证明跨距 D ≥ 2 的热块迹范数 ≤ Cnt/D³。</text>
+<text x="99" y="1658" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="400" text-anchor="start">R13 在 n ≤ C₀d³ 下把固定时间的远点热响应转为频窗探针。</text>
+<text x="99" y="1695" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="400" text-anchor="start">R14 控制两端容量乘积，单球内再细分不能提高容量总和。</text>
+<text x="99" y="1732" fill="#995100" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="700" text-anchor="start">仍缺由单个峰值点对强制宏观响应的证明。</text>
+</g>
+<g id="node-F">
+<rect x="941" y="1074" width="43" height="36" rx="5" fill="#A2333F" stroke="none" stroke-width="2"/>
+<text x="962.5" y="1101" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.00" font-weight="700" text-anchor="middle">F</text>
+<text x="999" y="1101" fill="#102940" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="27.50" font-weight="700" text-anchor="start">有序割的乘积界</text>
+<text x="1698" y="1099" fill="#A2333F" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="20.50" font-weight="700" text-anchor="end">R21–R24</text>
+<text x="943" y="1145" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="400" text-anchor="start">R21 处理秩一割。R22 A 在邻割双侧全覆盖下允许高秩割。</text>
+<text x="943" y="1182" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="400" text-anchor="start">R23 的单侧反例没有峰值。R24 C 给出 d = 3 的精确峰值图。</text>
+<text x="943" y="1219" fill="#A2333F" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="700" text-anchor="start">× 仅一侧全覆盖仍能无损推广乘积界。</text>
+<text x="943" y="1256" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="400" text-anchor="start">保留双侧覆盖的定理不受影响。</text>
+</g>
+<g id="node-D">
+<polyline points="943,1289 1697,1289" fill="none" stroke="#D5E0E8" stroke-linejoin="round" stroke-width="2" />
+<rect x="941" y="1312" width="43" height="36" rx="5" fill="#A2333F" stroke="none" stroke-width="2"/>
+<text x="962.5" y="1339" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.00" font-weight="700" text-anchor="middle">D</text>
+<text x="999" y="1339" fill="#102940" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="27.50" font-weight="700" text-anchor="start">低频计数与逐层失衡</text>
+<text x="1698" y="1337" fill="#A2333F" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="20.50" font-weight="700" text-anchor="end">R22–R25</text>
+<text x="943" y="1383" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="400" text-anchor="start">R22 B 用校正后的 a、b 得 n ≥ r³ / [46³(1+a+b)²]。</text>
+<text x="943" y="1420" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="400" text-anchor="start">R24 D 用另一个失衡量给出带误差界。两式均保留。</text>
+<text x="943" y="1457" fill="#A2333F" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="700" text-anchor="start">× 总能重分层使相应误差量有界。</text>
+<text x="943" y="1494" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="400" text-anchor="start">R23 与 R25 B 分别否定这两种保证，三次规模就会失效。</text>
+</g>
+<g id="node-V">
+<polyline points="943,1527 1697,1527" fill="none" stroke="#D5E0E8" stroke-linejoin="round" stroke-width="2" />
+<rect x="941" y="1550" width="43" height="36" rx="5" fill="#A2333F" stroke="none" stroke-width="2"/>
+<text x="962.5" y="1577" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.00" font-weight="700" text-anchor="middle">V</text>
+<text x="999" y="1577" fill="#102940" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="27.50" font-weight="700" text-anchor="start">两条压缩路径</text>
+<text x="1698" y="1575" fill="#A2333F" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="20.50" font-weight="700" text-anchor="end">R24–R27</text>
+<text x="943" y="1621" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="400" text-anchor="start">R25 A 构造正交投影增量。R26 A 在度量条件数有界时证明，</text>
+<text x="943" y="1658" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="400" text-anchor="start">任一长路径的正谱隙一致有下界，即可推出 n ≥ c d³。</text>
+<text x="943" y="1695" fill="#A2333F" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="700" text-anchor="start">× 任意峰值图总能选到至少一条快的长路径。</text>
+<text x="943" y="1732" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="400" text-anchor="start">R27 对所有长分层给出反例，图的规模远超 d³。</text>
+</g>
+<g id="node-S">
+<rect x="1785" y="1074" width="43" height="36" rx="5" fill="#624A92" stroke="none" stroke-width="2"/>
+<text x="1806.5" y="1101" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.00" font-weight="700" text-anchor="middle">S</text>
+<text x="1843" y="1101" fill="#102940" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="27.50" font-weight="700" text-anchor="start">消去与隐藏频率</text>
+<text x="2542" y="1099" fill="#624A92" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="20.50" font-weight="700" text-anchor="end">R3–R5 · R7–R11</text>
+<text x="1787" y="1145" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="400" text-anchor="start">R3–R5 限制变号、零点及删端点后的共振。R7–R8 检验</text>
+<text x="1787" y="1182" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="400" text-anchor="start">条件路径的分离响应与方差。仍须核对原端点可见性。</text>
+<text x="1787" y="1219" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="400" text-anchor="start">R9–R11 在真实峰值图中实现消去，完整距离带也会失效。</text>
+<text x="1787" y="1256" fill="#A2333F" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="700" text-anchor="start">× 中央带观察到的慢模态必进入原点对的混合谱。</text>
+</g>
+<g id="node-H">
+<polyline points="1787,1289 2541,1289" fill="none" stroke="#D5E0E8" stroke-linejoin="round" stroke-width="2" />
+<rect x="1785" y="1312" width="43" height="36" rx="5" fill="#624A92" stroke="none" stroke-width="2"/>
+<text x="1806.5" y="1339" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.00" font-weight="700" text-anchor="middle">H</text>
+<text x="1843" y="1339" fill="#102940" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="27.50" font-weight="700" text-anchor="start">为什么还需要全图一致性</text>
+<text x="2542" y="1337" fill="#624A92" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="20.50" font-weight="700" text-anchor="end">R28–R31</text>
+<text x="1787" y="1383" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="400" text-anchor="start">R28 的到达条件和 R29 的热核正则性均有非峰值图通过。</text>
+<text x="1787" y="1420" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="400" text-anchor="start">R30 的带符号矩阵通过局部检验，内部却有正非对角元。</text>
+<text x="1787" y="1457" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="400" text-anchor="start">真实图的中央带体积约束排除了保留指定数据的补全。</text>
+<text x="1787" y="1494" fill="#995100" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="700" text-anchor="start">R31 的极小非零系数也不能当成精确消去。</text>
+</g>
+<g id="node-T">
+<polyline points="1787,1527 2541,1527" fill="none" stroke="#D5E0E8" stroke-linejoin="round" stroke-width="2" />
+<rect x="1785" y="1550" width="43" height="36" rx="5" fill="#624A92" stroke="none" stroke-width="2"/>
+<text x="1806.5" y="1577" fill="#FFFFFF" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.00" font-weight="700" text-anchor="middle">T</text>
+<text x="1843" y="1577" fill="#102940" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="27.50" font-weight="700" text-anchor="start">树上的独立分类</text>
+<text x="2542" y="1575" fill="#624A92" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="20.50" font-weight="700" text-anchor="end">R15–R20</text>
+<text x="1787" y="1621" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="400" text-anchor="start">R15 选路后，R16–R17 得到近均匀分层的最短路算术条件。</text>
+<text x="1787" y="1658" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="400" text-anchor="start">R18 证明两叶达峰仅见于单边或偶数阶星图。R19 排除</text>
+<text x="1787" y="1695" fill="#243C50" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="400" text-anchor="start">用单点谱隙代替混合谱隙。R20 的大数界限于逐层等分枝树。</text>
+<text x="1787" y="1732" fill="#995100" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="23.50" font-weight="700" text-anchor="start">一般树上是否存在距离 6 或 7 的峰值点对仍待解。</text>
+</g>
+<polyline points="72,1800 2568,1800" fill="none" stroke="#BCCCD8" stroke-linejoin="round" stroke-width="2" />
+<text x="72" y="1844" fill="#456075" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="21.00" font-weight="400" text-anchor="start">公开依据   CGS · arXiv 2505.11986v4      OH · arXiv 2611.21567v1      基线 · GitHub 3ffbb2b</text>
+<text x="2568" y="1844" fill="#102940" font-family="Noto Sans CJK SC, DejaVu Sans, sans-serif" font-size="21.00" font-weight="700" text-anchor="end">公开版  /  逐条假设与核验范围见索引     01 / 01</text>
+</svg>

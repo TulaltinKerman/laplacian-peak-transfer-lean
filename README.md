@@ -2,6 +2,10 @@
 
 Date: 2026-12-28. This repository independently proves the finite vertex lower bound for every finite simple connected unweighted graph with exact combinatorial-Laplacian peak transfer. No graph spectral assumptions remain in the final theorem.
 
+[R1–R32 证明路线图与逐轮索引 · Research roadmap and round index](docs/research-roadmap-r1-r32/README.md)
+
+一般无权图的纯三次下界仍未解决。 The log-free cubic bound for general unweighted graphs remains open.
+
 ## Main checked statement
 
 `PeakDotReview.exactLaplacianPeakVertexBound`, in `GraphEvolution.lean`, states that for vertices u,v with graph distance d≥4 and an exact peak at t>0,
